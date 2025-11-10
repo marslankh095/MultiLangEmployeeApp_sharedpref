@@ -1,27 +1,41 @@
 ![Preview](1.PNG)
 
 
-Sure! Let me break it down in 5 simple lines regarding your companion object and localization:
+# MultiLangEmployeeApp 🇬🇧🇵🇰
 
-companion object { val employeeList = mutableListOf<Employee>() } → shared static-like storage for all employees across activities.
+An Android app built with **Kotlin** demonstrating full **localization support** (English & Urdu) with:
+- SharedPreferences-based language persistence
+- Multi-screen navigation (Main, Employee List, Language Selection)
+- RecyclerView adapter
+- BaseActivity locale handling
 
-When you create a new Employee and add it:
+### 🧠 Features
+- Add & view employees
+- Change app language
+- Language persists after restart
 
-employeeList.add(Employee(...))
+### 📱 Built With
+- Kotlin
+- Android View system (no Jetpack Compose)
+- No external dependencies
 
+### 🗣️ Supported Languages
+- English (default)
+- Urdu
 
-→ It’s stored in the companion object so all activities can access the same list.
-
-Strings like getString(R.string.added_success) → automatically fetch localized text based on current language.
-
-Language selection in LanguageActivity updates BaseActivity.currentLang → which applies locale in attachBaseContext(), affecting all getString() calls.
-
-So whenever you show a Toast or set a string, Android fetches the correct string from the English or Urdu strings.xml based on the current locale.
-
+**Demo Flow**
+1. Launch app → English by default  
+2. Go to Language screen → select Urdu  
+3. App restarts → now in Urdu  
+4. Selection saved permanently  
 Basically:
 
 Companion object → shared data (employeeList)
-
 getString(R.string.*) → fetch localized text automatically
-
 BaseActivity + currentLang → applies the chosen language across screens
+
+
+We’ll make three key updates:
+Add a SharedPref helper
+Update BaseActivity to read from it
+Update LanguageActivity to save selected language
