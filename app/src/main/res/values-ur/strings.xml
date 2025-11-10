@@ -1,0 +1,10 @@
+<resources>
+
+    <string name="name_hint">نام درج کریں</string>
+    <string name="salary_hint">تنخواہ درج کریں</string>
+    <string name="btnlan">تنخواہ zuban کریں</string>
+    <string name="add_employee">ملازم شامل کریں</string>
+    <string name="view_employees">ملازمین دیکھیں</string>
+    <string name="added_success">کامیابی سے شامل ہوگیا</string>
+    <string name="enter_all_details">براہ مہربانی تمام تفصیلات درج کریں</string>
+</resources>

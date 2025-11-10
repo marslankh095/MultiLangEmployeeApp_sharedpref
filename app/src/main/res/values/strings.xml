@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name" translatable="false">Employee App</string>
+    <string name="name_hint">Enter Name</string>
+    <string name="salary_hint">Enter Salary</string>
+    <string name="add_employee">Add Employee</string>
+    <string name="view_employees">View Employees</string>
+    <string name="btnlan">btnlan</string>
+    <string name="added_success">added successfully</string>
+    <string name="enter_all_details">Please enter all details</string>
+</resources>
